@@ -9,12 +9,12 @@
 
 ### About me / 自己紹介
 
-I'm a 3rd year Software Engineering Student at Universiti Teknologi Malaysia building toward a full-stack skill set — currently focused on frontend (HTML, CSS, JavaScript, Vue.js, React), with a background in C++. I'm also exploring backend development, Python for data, mobile apps, and docker.
+I'm a Final year Software Engineering Student at Universiti Teknologi Malaysia building toward a full-stack skill set — currently focused on frontend (HTML, CSS, JavaScript, Vue.js, React), with a background in C++. I'm also exploring backend development, Python for data, mobile apps, and docker.
 
 My goal is to work as an engineer in Japan. I hold JLPT N1 and am actively building projects to grow my portfolio.
 
 ```text
-Currently working on: Final Year Project 
+Currently working on: Automated Internship Management System (Laravel + Vue) 
 ```
 
 ### Currently learning / 学習中
@@ -23,7 +23,7 @@ Currently working on: Final Year Project
 |---|---|
 | Frontend | HTML · CSS(Tailwind)· Bootstrap · JavaScript(Vue.js) ．Typescript |
 | Backend | Node.js(Express.js) |
-| Data | C++ . Python *(coming soon)* |
+| Data | C++ . Python |
 | Tools | Git · GitHub · VS Code |
 
 
@@ -57,9 +57,6 @@ Currently working on: Final Year Project
   </a>
   <a href="https://www.linkedin.com/in/muhammadafifhaziq/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin logo"  />
-  </a>
-  <a href="https://instagram.com/afif_hzz" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram logo"  />
   </a>
 </div>
 

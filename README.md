@@ -9,7 +9,7 @@
 
 ### About me / 自己紹介
 
-I'm a Final year Software Engineering Student at Universiti Teknologi Malaysia building toward a full-stack skill set — currently focused on frontend (HTML, CSS, JavaScript, Vue.js, React), with a background in C++. I'm also exploring backend development, Python for data, mobile apps, and docker.
+I'm a Final year Software Engineering Student at Universiti Teknologi Malaysia building toward a full-stack skill set, currently focused on frontend (HTML, CSS, JavaScript, Vue.js, React), with a background in C++. I'm also exploring backend development, Python for data, mobile apps, and docker.
 
 My goal is to work as an engineer in Japan. I hold JLPT N1 and am actively building projects to grow my portfolio.
 
@@ -23,7 +23,8 @@ Currently working on: Automated Internship Management System (Laravel + Vue)
 |---|---|
 | Frontend | HTML · CSS(Tailwind)· Bootstrap · JavaScript(Vue.js) ．Typescript |
 | Backend | Node.js(Express.js) |
-| Data | C++ . Python |
+| Data | C++ . Python . Java|
+| Database | SQL |
 | Tools | Git · GitHub · VS Code |
 
 
@@ -38,6 +39,8 @@ Currently working on: Automated Internship Management System (Laravel + Vue)
 - JavaScript (comfortable)
 - TypeScript (learning)
 - C++ (comfortable)
+- Java (learning)
+- SQL (learning)
 - HTML / CSS (comfortable)
 - Python (learning)
 - Dart (learning)
